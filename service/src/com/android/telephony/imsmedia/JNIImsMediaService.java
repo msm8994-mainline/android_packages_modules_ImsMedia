@@ -104,6 +104,13 @@ public class JNIImsMediaService {
     public static native void setLogMode(int logMode, int debugLogMode);
 
     /**
+     * Set the libimsmedia test mode
+     *
+     * @param testMode The test mode
+     */
+    public static native void setTestMode(int testMode);
+
+    /**
      * Gets intance of JNIImsMediaService for jni interface
      *
      * @return instance of JNIImsMediaService
